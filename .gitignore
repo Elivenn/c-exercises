@@ -1,0 +1,14 @@
+# Compiled binaries
+*.exe
+*.out
+*.o
+
+# Generated report outputs
+payroll_report.txt
+asphalt_report.txt
+system_log.txt
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
